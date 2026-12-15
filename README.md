@@ -1,13 +1,4 @@
-#  Hello, I'm Tiago Serafim 👋
-
-🎓 I'm currently studying *Computer Science*   
-📚 At the moment, I'm learning the basics of Java and exploring programming logic
-
----
-
-### 📫 How to reach me
-- [LinkedIn](https://www.linkedin.com/in/tiagoserafim/)
-- Tiagoserafimc@gmail.com
+#  Hello 👋
   
 ---
 
